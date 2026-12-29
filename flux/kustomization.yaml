@@ -8,13 +8,11 @@ metadata:
 
   namespace: flux-system 
 
- spec: 
-
-  interval: 5m 
-
-  path: ./apps/catalogue 
-
-  prune: false 
+spec:
+  interval: 5m
+  path: ./apps/catalogue
+  targetNamespace: default
+  prune: false
 
   sourceRef: 
 
